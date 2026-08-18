@@ -36,8 +36,8 @@
 ## GitHub 数据
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=Baldwinzc&show_icons=true&theme=github_dark&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Baldwinzc&layout=compact&theme=github_dark&hide_border=true" height="160" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Baldwinzc&show_icons=true&theme=github_dark&hide_border=true" height="160" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Baldwinzc&layout=compact&theme=github_dark&hide_border=true" height="160" />
 </p>
 
 ## 联系我
