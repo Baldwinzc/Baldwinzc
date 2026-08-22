@@ -23,11 +23,12 @@
 
 <table>
   <tr>
-    <td width="80" valign="top">
+    <td width="148" valign="top">
       <img src="assets/xd.png" width="64" alt="心动网络" />
+      <img src="assets/taptap.png" width="64" alt="TapTap" />
     </td>
     <td valign="top">
-      <b><a href="https://www.xd.com/">心动网络（TapTap）</a></b> · AI 应用开发<br/>
+      <b><a href="https://www.xd.com/">心动网络</a>（<a href="https://www.taptap.cn/">TapTap</a>）</b> · AI 应用开发<br/>
       国内极具知名度的游戏公司、中国互联网百强企业。旗下 TapTap 是中国领先的游戏推荐社区。
     </td>
   </tr>
@@ -60,12 +61,6 @@
   </tr>
 </table>
 
-## 技术栈
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,docker,linux,git,vscode" />
-</p>
-
 ## 代表项目
 
 **[ComfyUI-LoraBlockWeight](https://github.com/Baldwinzc/ComfyUI-LoraBlockWeight)** ⭐ 20+
@@ -73,6 +68,20 @@
 
 **[citelocal-agent](https://github.com/Baldwinzc/citelocal-agent)** ⭐ 10+
 100% 本地运行的论文研究助手——在自己机器上向 PDF 提问，引用精确到页、可逐条核验，支持 Ollama。
+
+## 技术栈
+
+**Agent** · Python · LangGraph · FastAPI · PostgreSQL / pgvector · FAISS · Ollama
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker" />
+
+**AIGC** · PyTorch · ComfyUI · Diffusers · HuggingFace · OpenCV
+
+<img src="https://skillicons.dev/icons?i=pytorch,opencv" />
+
+**工程** · Vue · Python · Linux · Git
+
+<img src="https://skillicons.dev/icons?i=vue,python,linux,git" />
 
 ## GitHub 数据
 
