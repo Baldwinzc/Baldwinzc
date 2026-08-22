@@ -4,7 +4,7 @@
 
 **LLM Agent / AIGC 开发者** · 广东工业大学计算机研究生
 
-[邮箱](mailto:1018067278@qq.com) · [GitHub](https://github.com/Baldwinzc)
+[邮箱](mailto:1018067278@qq.com) · [19830431580](tel:19830431580)
 
 </div>
 
@@ -23,38 +23,42 @@
 
 <table>
   <tr>
-    <td width="148" valign="top">
-      <img src="assets/xd.png" width="64" alt="心动网络" />
-      <img src="assets/taptap.png" width="64" alt="TapTap" />
+    <td width="148" valign="middle">
+      <table>
+        <tr>
+          <td><img src="assets/xd.png" width="56" height="56" alt="心动网络" /></td>
+          <td><img src="assets/taptap.png" width="56" height="56" alt="TapTap" /></td>
+        </tr>
+      </table>
     </td>
-    <td valign="top">
+    <td valign="middle">
       <b><a href="https://www.xd.com/">心动网络</a>（<a href="https://www.taptap.cn/">TapTap</a>）</b> · AI 应用开发<br/>
       国内极具知名度的游戏公司、中国互联网百强企业。旗下 TapTap 是中国领先的游戏推荐社区。
     </td>
   </tr>
   <tr>
-    <td width="80" valign="top">
-      <img src="assets/guangzhuiyuan.png" width="64" alt="光锥元科技" />
+    <td width="80" valign="middle">
+      <img src="assets/guangzhuiyuan.png" width="56" height="56" alt="光锥元科技" />
     </td>
-    <td valign="top">
+    <td valign="middle">
       <b><a href="https://www.guangzhuiyuan.com/">光锥元科技</a></b> · AIGC 算法<br/>
       面向全球的 AI 影像应用公司，将视觉技术做成 PrettyUp、OldRoll 等创作产品。
     </td>
   </tr>
   <tr>
-    <td width="80" valign="top">
-      <img src="assets/donson.png" width="64" alt="东信时代" />
+    <td width="80" valign="middle">
+      <img src="assets/donson.png" width="56" height="56" alt="东信时代" />
     </td>
-    <td valign="top">
+    <td valign="middle">
       <b><a href="https://www.donson.com.cn/">东信时代</a></b> · Agent 应用开发<br/>
       中国领先的营销科技企业，入选中国互联网综合实力百强。
     </td>
   </tr>
   <tr>
-    <td width="80" valign="top">
-      <img src="assets/taizhou.png" width="64" alt="泰洲科技" />
+    <td width="80" valign="middle">
+      <img src="assets/taizhou.png" width="56" height="56" alt="泰洲科技" />
     </td>
-    <td valign="top">
+    <td valign="middle">
       <b><a href="https://www.taizhoukeji.com/">泰洲科技</a></b> · AI 应用开发<br/>
       全球 500 强信赖的 AI 报关领航企业，提供跨境智能通关与合规服务。
     </td>
@@ -71,17 +75,40 @@
 
 ## 技术栈
 
-**Agent** · Python · LangGraph · FastAPI · PostgreSQL / pgvector · FAISS · Ollama
+**Agent**
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,postgres,docker" />
+<table>
+  <tr>
+    <td align="center" width="90"><img src="assets/stack/python.svg" width="40" height="40" alt="Python" /><br/>Python</td>
+    <td align="center" width="90"><img src="assets/stack/langgraph.svg" width="40" height="40" alt="LangGraph" /><br/>LangGraph</td>
+    <td align="center" width="90"><img src="assets/stack/fastapi.svg" width="40" height="40" alt="FastAPI" /><br/>FastAPI</td>
+    <td align="center" width="90"><img src="assets/stack/postgresql.svg" width="40" height="40" alt="PostgreSQL" /><br/>PostgreSQL<br/>/ pgvector</td>
+    <td align="center" width="90"><img src="assets/stack/ollama.svg" width="40" height="40" alt="Ollama" /><br/>Ollama</td>
+    <td align="center" width="90" valign="middle"><br/>FAISS</td>
+  </tr>
+</table>
 
-**AIGC** · PyTorch · ComfyUI · Diffusers · HuggingFace · OpenCV
+**AIGC**
 
-<img src="https://skillicons.dev/icons?i=pytorch,opencv" />
+<table>
+  <tr>
+    <td align="center" width="90"><img src="assets/stack/pytorch.svg" width="40" height="40" alt="PyTorch" /><br/>PyTorch</td>
+    <td align="center" width="90"><img src="assets/stack/comfyui.svg" width="40" height="40" alt="ComfyUI" /><br/>ComfyUI</td>
+    <td align="center" width="90"><img src="assets/stack/huggingface.svg" width="40" height="40" alt="HuggingFace" /><br/>HuggingFace<br/>/ Diffusers</td>
+    <td align="center" width="90"><img src="assets/stack/opencv.svg" width="40" height="40" alt="OpenCV" /><br/>OpenCV</td>
+  </tr>
+</table>
 
-**工程** · Vue · Python · Linux · Git
+**工程**
 
-<img src="https://skillicons.dev/icons?i=vue,python,linux,git" />
+<table>
+  <tr>
+    <td align="center" width="90"><img src="assets/stack/vue.svg" width="40" height="40" alt="Vue" /><br/>Vue</td>
+    <td align="center" width="90"><img src="assets/stack/python.svg" width="40" height="40" alt="Python" /><br/>Python</td>
+    <td align="center" width="90"><img src="assets/stack/linux.svg" width="40" height="40" alt="Linux" /><br/>Linux</td>
+    <td align="center" width="90"><img src="assets/stack/git.svg" width="40" height="40" alt="Git" /><br/>Git</td>
+  </tr>
+</table>
 
 ## GitHub 数据
 
@@ -89,8 +116,3 @@
   <img src="https://github-stats-extended.vercel.app/api?username=Baldwinzc&show_icons=true&theme=github_dark&hide_border=true" height="160" />
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Baldwinzc&layout=compact&theme=github_dark&hide_border=true" height="160" />
 </p>
-
-## 联系我
-
-- 邮箱：[1018067278@qq.com](mailto:1018067278@qq.com)
-- GitHub：[github.com/Baldwinzc](https://github.com/Baldwinzc)
