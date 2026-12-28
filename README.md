@@ -34,7 +34,7 @@
     </td>
     <td valign="middle">
       <b><a href="https://www.xd.com/">心动网络</a>（<a href="https://www.taptap.cn/">TapTap</a>）</b> · AI 应用开发<br/>
-      国内极具知名度的游戏公司、中国互联网百强企业。旗下 TapTap 是中国领先的游戏推荐社区。
+      港股上市游戏公司（HK:02400），旗下 TapTap 是国内头部游戏分发与社区平台，中国版月活用户约 <b>4,500 万</b>。
     </td>
   </tr>
   <tr>
@@ -43,7 +43,7 @@
     </td>
     <td valign="middle">
       <b><a href="https://www.guangzhuiyuan.com/">光锥元科技</a></b> · AIGC 算法<br/>
-      面向全球的 AI 影像应用公司，将视觉技术做成 PrettyUp、OldRoll 等创作产品。
+      全球化 AI 影像创作平台，累计用户突破 <b>5 亿</b>，旗下多款产品跻身全球 <b>100+ 个国家应用总榜 Top 100</b>。
     </td>
   </tr>
   <tr>
@@ -52,7 +52,7 @@
     </td>
     <td valign="middle">
       <b><a href="https://www.donson.com.cn/">东信时代</a></b> · Agent 应用开发<br/>
-      中国领先的营销科技企业，入选中国互联网综合实力百强。
+      国内领先的 AI 营销科技企业，入选<b>福布斯中国人工智能科技企业 Top 50</b>，2025 年营收达 <b>151 亿元</b>。
     </td>
   </tr>
   <tr>
@@ -61,7 +61,7 @@
     </td>
     <td valign="middle">
       <b><a href="https://www.taizhoukeji.com/">泰洲科技</a></b> · AI 应用开发<br/>
-      全球 500 强信赖的 AI 报关领航企业，提供跨境智能通关与合规服务。
+      国内领先的 AI 智能通关服务商，拥有<b>千万级通关数据</b>，服务富士康、顺丰、格力等 <b>10,000+ 家企业</b>。
     </td>
   </tr>
 </table>
