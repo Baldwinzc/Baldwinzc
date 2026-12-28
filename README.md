@@ -74,9 +74,9 @@
       <a href="https://iclr.cc/Conferences/2026"><img src="assets/iclr.svg" width="124" alt="ICLR 2026" /></a>
     </td>
     <td valign="middle">
-      <b><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/82c5f628a36bc30a87cd72fe0a81affc-Abstract-Conference.html">Adjusting Prediction Model Through Wasserstein Geodesic for Causal Inference</a></b><br/>
-      <b>ICLR 2026</b> · <b>学生二作</b> · <code>CCF-A</code> · 机器学习三大顶会之一 · <a href="https://openreview.net/forum?id=pYLoHuLV45">OpenReview</a><br/>
-      沿 Wasserstein 测地线逐步调整预测模型，减轻处理组与对照组分布差异对反事实预测的影响。
+      <b>Adjusting Prediction Model Through Wasserstein Geodesic for Causal Inference</b><br/>
+      <b>ICLR 2026</b> · <b>学生二作</b> · <code>CCF-A</code> · 机器学习三大顶会之一<br/>
+      提出基于 Wasserstein 测地线的因果推断方法，通过构建中间分布与渐进式自训练，提升预测模型的跨分布泛化能力。
     </td>
   </tr>
   <tr>
@@ -85,8 +85,8 @@
     </td>
     <td valign="middle">
       <b>HyProSurv: Hypergraph Learning with Tissue-Aware Prototypes for Whole-Slide Image Survival Prediction</b><br/>
-      <b><a href="https://is-bdas.org/">ISBDAS 2027</a></b> · <b>学生一作</b> · <code>已录用</code> · 第十届大数据与应用统计国际学术研讨会<br/>
-      结合组织感知原型与超图学习，建模病理全切片图像中多个组织区域之间的关联，用于预测患者生存风险。
+      <b><a href="https://is-bdas.org/">ISBDAS 2027</a></b> · <b>学生一作</b> · <code>EI</code> · 第十届大数据与应用统计国际学术研讨会<br/>
+      提出基于组织感知原型的超图学习框架 HyProSurv，通过建模病理组织间的高阶关联，实现全切片病理图像的生存预测。
     </td>
   </tr>
 </table>
